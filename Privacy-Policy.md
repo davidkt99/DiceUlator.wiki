@@ -1,1 +1,1 @@
-Welcome to the DiceUlator wiki!
+DiceUlator collects no user data, the only data stored is the users current instances. This information is saved on the device itself, and not send anywhere.
